@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; line-height: 1.6; background: #eef2ff; color: #1e293b;
+       max-width: 600px; margin: 24px auto; padding: 0 16px; }
+h1 { color: #1d4ed8; text-align: center; }
+h2 { border-bottom: 2px solid #93c5fd; }
+li { margin: 4px 0; }
